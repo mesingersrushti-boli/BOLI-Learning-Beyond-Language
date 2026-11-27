@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172554">
+  <title>BOLI — Learning Beyond Language</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="BOLI home">
+        <span class="brand-mark">ब</span>
+        <span><strong>BOLI</strong><small>Learning Beyond Language</small></span>
+      </a>
+      <span class="prototype-label">VOICE LEARNING PROTOTYPE</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">YOUR LANGUAGE. YOUR VOICE. YOUR LEARNING.</p>
+          <h1>Ask your question.<br><span>Learn your way.</span></h1>
+          <p class="intro">A friendly learning companion for school concepts. Speak naturally, in the language that feels comfortable.</p>
+          <div class="language-row">
+            <label for="language">Explanation language</label>
+            <select id="language">
+              <option value="en-IN">English</option>
+              <option value="hi-IN">Hindi</option>
+              <option value="mr-IN">Marathi</option>
+            </select>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="art-card"><span class="sound-wave">♫</span><span class="art-label">Listen · Ask · Understand</span></div>
+          <span class="floating-dot dot-a"></span><span class="floating-dot dot-b"></span>
+        </div>
+      </section>
+
+      <section class="learning-panel" aria-labelledby="ask-title">
+        <div class="panel-heading">
+          <div><p class="eyebrow">LET'S LEARN TOGETHER</p><h2 id="ask-title">What would you like to understand?</h2></div>
+          <span class="status-pill"><span class="status-dot"></span> Ready to learn</span>
+        </div>
+
+        <div class="ask-box">
+          <label class="sr-only" for="question">Type your school question</label>
+          <textarea id="question" rows="3" placeholder="Try: Why do plants need sunlight?"></textarea>
+          <div class="ask-actions">
+            <button id="mic-button" class="mic-button" type="button"><span aria-hidden="true">🎙</span> <span id="mic-label">Speak your question</span></button>
+            <button id="ask-button" class="primary-button" type="button">Explain to me <span aria-hidden="true">→</span></button>
+          </div>
+          <p id="voice-support" class="helper-text">You can speak or type. Voice recognition depends on your browser and language support.</p>
+        </div>
+
+        <div class="suggestions">
+          <span class="suggestions-title">Try asking</span>
+          <button class="suggestion" data-question="Why do plants need sunlight?">Why do plants need sunlight?</button>
+          <button class="suggestion" data-question="What is evaporation?">What is evaporation?</button>
+          <button class="suggestion" data-question="Explain the water cycle.">Explain the water cycle.</button>
+        </div>
+
+        <section id="answer-card" class="answer-card hidden" aria-live="polite">
+          <div class="answer-header">
+            <div><p class="eyebrow">BOLI'S EXPLANATION</p><h3 id="answer-title">Let's understand it</h3></div>
+            <button id="read-button" class="icon-button" type="button" aria-label="Read explanation aloud" title="Read aloud">🔊</button>
+          </div>
+          <p id="answer-text" class="answer-text"></p>
+          <div id="key-idea" class="key-idea"></div>
+          <div class="followup-row">
+            <button id="quiz-button" class="secondary-button" type="button">Try a quick quiz</button>
+            <button id="clear-button" class="text-button" type="button">Ask another question</button>
+          </div>
+        </section>
+
+        <section id="quiz-card" class="quiz-card hidden" aria-live="polite">
+          <p class="eyebrow">QUICK CHECK</p>
+          <h3 id="quiz-question">Let's check what you learned</h3>
+          <div id="quiz-options" class="quiz-options"></div>
+          <p id="quiz-feedback" class="quiz-feedback" role="status"></p>
+        </section>
+      </section>
+
+      <section class="how-it-works">
+        <div><span class="step-number">01</span><h3>Speak naturally</h3><p>Ask in English, Hindi or Marathi when your browser supports it.</p></div>
+        <div><span class="step-number">02</span><h3>Understand simply</h3><p>Get a clear, student-friendly explanation with a key idea.</p></div>
+        <div><span class="step-number">03</span><h3>Check your learning</h3><p>Try a short quiz and build confidence one concept at a time.</p></div>
+      </section>
+    </main>
+
+    <footer><span>BOLI · Your language. Your voice. Your learning.</span><span class="footer-note">Student prototype · No API key required</span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
